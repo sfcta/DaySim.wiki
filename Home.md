@@ -28,3 +28,11 @@ Welcome to the DaySim wiki!
 |PayToParkAtWorkplaceModel         |   X      |        |     |
 |TransitPassOwnershipModel         |   X      |        |     |
 
+Priority key
+* 0--no intermodel dependency (can do any time)
+* 1--provides logsums to priority 2 models (should do first)
+* 2--uses logsum from priority 1 models (do after priority 1)
+* X--no estimation data available
+
+Note:  Day Pattern and destination/location choice models are the most challenging.
+
