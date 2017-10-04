@@ -1,4 +1,4 @@
 # [[Home|home]]
-
-- [[Estimation Guidelines|guidelines]]
-- [[FAQs|faqs]]
+- [[Estimation|Estimation]]
+  - [[Estimation Guidelines|guidelines]]
+  - [[FAQs|faqs]]
