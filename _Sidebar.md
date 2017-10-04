@@ -1,5 +1,5 @@
 # [[Home|home]]
 - [[Estimation Home|Estimation]]
-  - [[Estimation Steps|Steps]]
-  - [[Estimation Guidelines|guidelines]]
+  - [[Estimation Steps|Estimation Steps]]
+  - [[Estimation Guidelines|Guidelines]]
   - [[FAQs|faqs]]
