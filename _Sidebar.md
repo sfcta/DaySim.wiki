@@ -1,5 +1,6 @@
 # [[Home|home]]
 - [[Estimation Home|Estimation]]
+  - [[Meeting Note|Meeting Notes]]
   - [[Estimation Steps|Estimation Steps]]
   - [[Estimation Guidelines|Guidelines]]
   - [[FAQs|faqs]]
