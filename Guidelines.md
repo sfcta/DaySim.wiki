@@ -1,4 +1,4 @@
-1. Run the estimation process using existing specification in DaySim (from a different region implementation).
+1. Run the estimation process using existing specification in DaySim (from a different region implementation). Refer to the [[Estimation Steps|Estimation Steps]].
 
 2. Compare the newly estimated coefficients with existing coefficients:
 * If a variable is significant in both existing and new specification
