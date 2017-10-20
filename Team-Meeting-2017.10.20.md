@@ -8,3 +8,4 @@
   - Constraining the nesting coefficient to 1.
   - Trying with regular distance-based bike and walk skims.
   - Stripping the specification to have only have mode constants and time and cost coefficients.
+- Schedule an internal meeting so that Dan and Drew could push forward on other independent models.
